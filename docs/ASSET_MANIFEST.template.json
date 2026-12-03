@@ -1,0 +1,49 @@
+{
+  "assets": [],
+  "schema_version": "1.0",
+  "description": "Template for documenting assets used in the Godot VRM production pipeline. Copy this file, populate the assets array, and rename without .template suffix.",
+  "fields": {
+    "path": {
+      "type": "string",
+      "description": "Relative path of the asset within the repository."
+    },
+    "source_url": {
+      "type": "string",
+      "description": "URL where the asset was originally acquired."
+    },
+    "source_project": {
+      "type": "string",
+      "description": "Name of the originating project or repository."
+    },
+    "acquired_at": {
+      "type": "string",
+      "format": "date-time",
+      "description": "ISO 8601 timestamp when the asset was acquired."
+    },
+    "license": {
+      "type": "string",
+      "description": "License under which the asset is provided (e.g., CC-BY-4.0, MIT, Apache-2.0, PROPRIETARY)."
+    },
+    "file_size_bytes": {
+      "type": "integer",
+      "description": "Size of the asset file in bytes."
+    },
+    "sha256": {
+      "type": "string",
+      "description": "SHA-256 hash of the asset file for integrity verification."
+    },
+    "godot_version_tested": {
+      "type": "string",
+      "description": "Godot version used to validate the asset import (e.g., 4.7.2-stable)."
+    },
+    "import_status": {
+      "type": "string",
+      "enum": ["pending", "imported", "failed", "skipped"],
+      "description": "Current import validation status."
+    },
+    "notes": {
+      "type": "string",
+      "description": "Free-form notes regarding the asset, import quirks, or special handling."
+    }
+  }
+}
