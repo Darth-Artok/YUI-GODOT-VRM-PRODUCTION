@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "description": "Test verdict matrix for the acting system integration. All tests are marked NOT RUN until a harness is implemented and verified.",
+  "tests": [
+    {
+      "id": "ACT-01",
+      "name": "Asymmetric idle",
+      "verdict": "NOT RUN",
+      "evidence_required": ["commit_sha", "engine_build", "model_hash", "device", "logs", "video", "verdict"]
+    },
+    {
+      "id": "ACT-02",
+      "name": "Breathing",
+      "verdict": "NOT RUN",
+      "evidence_required": ["commit_sha", "engine_build", "model_hash", "device", "logs", "video", "verdict"]
+    },
+    {
+      "id": "ACT-03",
+      "name": "Transition continuity",
+      "verdict": "NOT RUN",
+      "evidence_required": ["commit_sha", "engine_build", "model_hash", "device", "logs", "video", "verdict"]
+    },
+    {
+      "id": "IK-01",
+      "name": "Arm IK",
+      "verdict": "NOT RUN",
+      "evidence_required": ["commit_sha", "engine_build", "model_hash", "device", "logs", "video", "verdict"]
+    },
+    {
+      "id": "IK-02",
+      "name": "Leg IK",
+      "verdict": "NOT RUN",
+      "evidence_required": ["commit_sha", "engine_build", "model_hash", "device", "logs", "video", "verdict"]
+    },
+    {
+      "id": "JOINT-01",
+      "name": "Joint continuity",
+      "verdict": "NOT RUN",
+      "evidence_required": ["commit_sha", "engine_build", "model_hash", "device", "logs", "video", "verdict"]
+    },
+    {
+      "id": "BAL-01",
+      "name": "Balance recovery",
+      "verdict": "NOT RUN",
+      "evidence_required": ["commit_sha", "engine_build", "model_hash", "device", "logs", "video", "verdict"]
+    },
+    {
+      "id": "INT-01",
+      "name": "Model integrity",
+      "verdict": "NOT RUN",
+      "evidence_required": ["commit_sha", "engine_build", "model_hash", "device", "logs", "video", "verdict"]
+    }
+  ]
+}
